@@ -4,14 +4,14 @@ const CONVOCATORIA_SEMANAL = {
   rival: 'CD Gimnástico Don Benito "A"',
   esLocal: true, // true = Local | false = Visitante
   
-  fecha: '27 ó 28 de noviembre de 2026', //Viernes, 27 de noviembre de 2026
-  fechaISO: '', // 2026-11-27 //AAAA-MM-DD (Necesario para el calendario)
-  estadoFecha: 'pendiente', // 'provisional' o 'confirmada' cuando sea oficial
+  fecha: '27 de noviembre de 2026', //Viernes, 27 de noviembre de 2026
+  fechaISO: '2026-11-27', // 2026-11-27 //AAAA-MM-DD (Necesario para el calendario)
+  estadoFecha: 'provisional', // 'provisional' o 'confirmada' cuando sea oficial
   
-  horaPartido: '',
+  horaPartido: '18:00',
   minutosAntelacion: 20,
   notasCitacion: '',
   
-  lugarKey: '', // pabellonDonBenito, pistaAzulDonBenito, pistaVerdeDonBenito, jaulaVva, pabellonMiajadas, pabellonValdivia, pabellonSantaAmalia
+  lugarKey: 'pistaAzulDonBenito', // pabellonDonBenito, pistaAzulDonBenito, pistaVerdeDonBenito, jaulaVva, pabellonMiajadas, pabellonValdivia, pabellonSantaAmalia
   equipacionSeleccionada: 1
 };
