@@ -6,7 +6,7 @@ const CONVOCATORIA_SEMANAL = {
   
   fecha: '20 de noviembre de 2026', //Viernes, 20 de noviembre de 2026
   fechaISO: '2026-11-20', // 2026-11-20 //AAAA-MM-DD (Necesario para el calendario)
-  estadoFecha: 'confirmada', // 'provisional' o 'confirmada' cuando sea oficial
+  estadoFecha: 'confirmada', //  'provisional', pendiente, 'confirmada' o 'modificada'
   
   horaPartido: '17:00',
   minutosAntelacion: 20,
